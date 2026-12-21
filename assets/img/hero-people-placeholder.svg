@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Family portrait placeholder</title>
+  <desc id="desc">Original flat vector illustration of four family members together, intended to be replaced with an approved campaign image.</desc>
+  <defs>
+    <linearGradient id="shirt-a" x1="120" x2="312" y1="420" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fffdf5"/>
+      <stop offset="1" stop-color="#dbe8e0"/>
+    </linearGradient>
+    <linearGradient id="shirt-b" x1="360" x2="560" y1="390" y2="740" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#176f76"/>
+      <stop offset="1" stop-color="#084254"/>
+    </linearGradient>
+    <linearGradient id="shirt-c" x1="202" x2="400" y1="508" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#8cc342"/>
+      <stop offset="1" stop-color="#5a9c35"/>
+    </linearGradient>
+    <linearGradient id="shirt-d" x1="376" x2="584" y1="500" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f8f4e9"/>
+      <stop offset="1" stop-color="#c5dcd5"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="361" cy="722" fill="#002c52" fill-opacity=".12" rx="268" ry="25"/>
+  <path fill="url(#shirt-a)" d="M66 760c8-125 31-223 97-276 29-24 63-35 104-35 78 0 137 47 164 129l48 182H66Z"/>
+  <path fill="#a75e42" d="M180 260c-8-76 25-132 89-142 57-9 101 29 104 94 3 65-31 133-88 142-56 9-97-32-105-94Z"/>
+  <path fill="#163a3c" d="M171 251c-17-62 1-129 43-163 26-21 73-36 115-14 40 20 57 60 49 103-19-24-36-42-68-47-34-5-51 8-76 27-16 13-38 25-63 25v69Z"/>
+  <path fill="#163a3c" d="M168 225c-18 17-28 41-26 71-22-31-23-74-7-105 4 15 14 27 33 34Z"/>
+  <path fill="#f3c9a7" d="M372 268c-5-75 31-128 91-134 60-7 100 39 96 104-4 65-43 126-99 130-52 4-84-39-88-100Z"/>
+  <path fill="#182f39" d="M362 236c-1-76 41-130 103-134 52-3 93 29 105 85-24-17-49-25-77-22-31 3-56 26-76 51-15 18-33 28-55 29Z"/>
+  <path fill="url(#shirt-b)" d="M333 760c6-139 31-255 92-313 30-28 67-42 111-42 50 0 91 19 119 58 38 53 53 151 59 297H333Z"/>
+  <path fill="#d69670" d="M245 432c-6-53 20-91 63-95 43-4 73 30 72 76-2 47-31 90-70 92-40 2-60-29-65-73Z"/>
+  <path fill="#52372e" d="M238 421c-4-48 21-83 62-89 27-4 55 9 70 34-32-10-49-4-67 13-17 16-35 29-65 27Z"/>
+  <path fill="#e9b38e" d="M390 459c-2-53 26-90 69-91 42-1 70 35 65 81-6 47-39 87-78 85-39-2-54-32-56-75Z"/>
+  <path fill="#292e32" d="M387 446c1-49 29-82 69-83 31-1 55 17 66 44-27-12-47-10-67 3-19 13-39 27-68 23Z"/>
+  <path fill="url(#shirt-c)" d="M162 760c8-90 25-157 64-195 20-20 47-30 79-30 38 0 67 15 88 46 27 39 37 102 42 179H162Z"/>
+  <path fill="url(#shirt-d)" d="M368 760c8-86 24-151 58-190 20-23 48-35 82-35 35 0 62 12 82 37 31 39 42 103 47 188H368Z"/>
+  <path stroke="#603b34" stroke-linecap="round" stroke-width="5" d="M218 302c10 9 22 9 32 0m55-4c10 9 21 9 30 0"/>
+  <path stroke="#603b34" stroke-linecap="round" stroke-width="5" d="M405 302c9 8 19 8 28 0m51-2c9 8 18 8 26 0"/>
+  <path stroke="#643e34" stroke-linecap="round" stroke-width="4" d="M267 475c8 7 17 7 25 0m60-1c8 7 16 7 23 0"/>
+  <path stroke="#643e34" stroke-linecap="round" stroke-width="4" d="M416 499c8 7 16 7 24 0m53-2c7 7 15 7 22 0"/>
+  <path stroke="#7d493a" stroke-linecap="round" stroke-width="5" d="M251 353c12 11 26 11 38 0m-8 22c8 4 16 4 24 0"/>
+  <path stroke="#8a493d" stroke-linecap="round" stroke-width="5" d="M427 378c12 10 25 10 37-1m-6 22c8 4 16 4 24 0"/>
+</svg>
