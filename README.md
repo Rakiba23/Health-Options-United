@@ -1,4 +1,5 @@
-# Health Options United: website redesign
+# Health-Options-United
+Health Options United Website
 
 Static redesign of healthoptionsunited.org. Plain HTML, CSS and JavaScript, with no build step and no dependencies.
 
