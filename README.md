@@ -25,7 +25,7 @@ The `.github/workflows/pages.yml` workflow deploys this static site whenever `ma
 ## Integrations kept as they are (don't change these IDs)
 
 - **Consultation survey:** `<iframe id="mLT99RzR4zJM2e0s0R0w" src="https://link.miglio.ai/widget/survey/mLT99RzR4zJM2e0s0R0w">` plus `https://link.miglio.ai/js/form_embed.js` (homepage and Contact page, `#quote`).
-- **Chat widget:** LeadConnector `loader.js`, `data-widget-id="6ae8b332d8e76540fe59f7a5"` (all pages).
+- **Chat widget:** LeadConnector `loader.js`, `data-widget-id="6ae8b332d8e76540fe59f7a5"` (all pages), with a locally styled “Hey There!” launcher.
 - **Contact map:** lazy-loaded, interactive Google Maps embed for the North Port office address, with a separate directions link.
 - **Walkthrough video:** the self-hosted `quote-walkthrough-with-music.mp4` from the GoHighLevel CDN. It's now in "How it works" and plays only when the visitor presses play; it was autoplaying above the hero.
 - **Phone:** `tel:+17717720210`. **Email:** `mailto:support@healthoptionsunited.org`.

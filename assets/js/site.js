@@ -57,6 +57,55 @@
     });
   }
 
+  /* ---------- Branded Ask Emily chat launcher ---------- */
+  var configureChatLauncher = function () {
+    var widget = $("chat-widget");
+    var shadow = widget && widget.shadowRoot;
+    if (!shadow) return false;
+
+    if (!shadow.querySelector("style[data-hou-chat-launcher]")) {
+      var style = document.createElement("style");
+      style.setAttribute("data-hou-chat-launcher", "");
+      style.textContent = [
+        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] { display:flex!important; align-items:center!important; justify-content:flex-start!important; gap:10px!important; width:156px!important; height:68px!important; padding:5px!important; border:2px solid #fff!important; border-radius:36px!important; background:rgba(255,255,255,.82)!important; box-shadow:0 4px 12px rgba(0,0,0,.18)!important; }",
+        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] .icon.widget-open-icon.active { display:flex!important; flex:0 0 52px!important; align-items:center!important; justify-content:center!important; width:52px!important; height:52px!important; border-radius:16px!important; background:#527d25!important; }",
+        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] .icon.widget-open-icon.active svg { display:none!important; }",
+        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] .icon.widget-open-icon.active::after { content:''; display:block; width:25px; height:25px; background:center/contain no-repeat url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 8V4m-2 0h4'/%3E%3Crect x='4' y='8' width='16' height='12' rx='2'/%3E%3Cpath d='M2 12h2m16 0h2M9 13h.01M15 13h.01M9 17h6'/%3E%3C/svg%3E\"); }",
+        ".hou-chat-label { color:#294d0b; font:600 13px/1.2 Arial,sans-serif; white-space:nowrap; }",
+        "#lc_text-widget--btn[aria-label='Select to close the chat widget'] .hou-chat-label { display:none!important; }",
+        "#lc_text-widget--btn:focus-visible { outline:3px solid #002c52!important; outline-offset:3px!important; }"
+      ].join("\n");
+      shadow.appendChild(style);
+    }
+
+    var decorateButton = function () {
+      var button = shadow.querySelector("#lc_text-widget--btn");
+      if (!button) return false;
+      if (!button.querySelector(".hou-chat-label")) {
+        var label = document.createElement("span");
+        label.className = "hou-chat-label";
+        label.textContent = "Hey There!";
+        label.setAttribute("aria-hidden", "true");
+        button.appendChild(label);
+      }
+      return true;
+    };
+
+    if (!decorateButton()) {
+      var shadowObserver = new MutationObserver(function () {
+        if (decorateButton()) shadowObserver.disconnect();
+      });
+      shadowObserver.observe(shadow, { childList: true, subtree: true });
+    }
+    return true;
+  };
+  if (!configureChatLauncher()) {
+    var chatWidgetObserver = new MutationObserver(function () {
+      if (configureChatLauncher()) chatWidgetObserver.disconnect();
+    });
+    chatWidgetObserver.observe(document.documentElement, { childList: true, subtree: true });
+  }
+
   /* ---------- Persistent quote survey dialog ---------- */
   var quoteDialog = $("#quote");
   if (quoteDialog && typeof quoteDialog.showModal === "function") {
