@@ -67,12 +67,14 @@
       var style = document.createElement("style");
       style.setAttribute("data-hou-chat-launcher", "");
       style.textContent = [
-        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] { display:flex!important; align-items:center!important; justify-content:space-between!important; gap:10px!important; box-sizing:border-box!important; width:auto!important; height:50px!important; padding:4px 5px 4px 16px!important; border:1px solid rgba(255,255,255,.75)!important; border-radius:25px!important; background:rgba(255,255,255,.6)!important; -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); box-shadow:0 6px 16px rgba(0,0,0,.18)!important; transform-origin:50% -14px; animation:hou-chat-dangle 3.6s ease-in-out infinite; }",
-        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] .icon.widget-open-icon.active { position:static!important; order:2; display:flex!important; flex:0 0 38px!important; align-items:center!important; justify-content:center!important; width:38px!important; height:38px!important; margin:0!important; border-radius:50%!important; background:#527d25!important; }",
-        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] .icon.widget-open-icon.active svg { display:none!important; }",
-        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] .icon.widget-open-icon.active::after { content:''; display:block; width:20px; height:20px; background:center/contain no-repeat url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 8V4m-2 0h4'/%3E%3Crect x='4' y='8' width='16' height='12' rx='2'/%3E%3Cpath d='M2 12h2m16 0h2M9 13h.01M15 13h.01M9 17h6'/%3E%3C/svg%3E\"); }",
+        "#lc_text-widget--btn { display:flex!important; align-items:center!important; justify-content:space-between!important; gap:10px!important; box-sizing:border-box!important; width:auto!important; height:50px!important; padding:4px 5px 4px 16px!important; border:1px solid rgba(255,255,255,.75)!important; border-radius:25px!important; background:rgba(255,255,255,.6)!important; -webkit-backdrop-filter:blur(8px); backdrop-filter:blur(8px); box-shadow:0 6px 16px rgba(0,0,0,.18)!important; }",
+        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] { transform-origin:50% -14px; animation:hou-chat-dangle 3.6s ease-in-out infinite; }",
+        "#lc_text-widget--btn .icon.active { position:static!important; order:2; display:flex!important; flex:0 0 38px!important; align-items:center!important; justify-content:center!important; width:38px!important; height:38px!important; margin:0!important; border-radius:50%!important; background:#527d25!important; }",
+        "#lc_text-widget--btn .icon.active svg { display:none!important; }",
+        "#lc_text-widget--btn .icon.active::after { content:''; display:block; width:20px; height:20px; background:center/contain no-repeat url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 8V4m-2 0h4'/%3E%3Crect x='4' y='8' width='16' height='12' rx='2'/%3E%3Cpath d='M2 12h2m16 0h2M9 13h.01M15 13h.01M9 17h6'/%3E%3C/svg%3E\"); }",
         ".hou-chat-label { order:1; color:#1b3606; font:600 13px/1.2 Arial,sans-serif; white-space:nowrap; }",
-        "#lc_text-widget--btn[aria-label='Select to close the chat widget'] .hou-chat-label { display:none!important; }",
+        "#lc_text-widget--btn[aria-label='Select to close the chat widget'] .icon.active::after { background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M6 6l12 12M18 6L6 18'/%3E%3C/svg%3E\"); }",
+        "#lc_text-widget--btn[aria-label='Select to open the chat widget'] .hou-chat-label__close, #lc_text-widget--btn[aria-label='Select to close the chat widget'] .hou-chat-label__open { display:none; }",
         "#lc_text-widget--btn:focus-visible { outline:3px solid #002c52!important; outline-offset:3px!important; }",
         "@keyframes hou-chat-dangle { 0%,100% { transform:rotate(-3deg); } 50% { transform:rotate(3deg); } }",
         "#lc_text-widget--btn[aria-label='Select to open the chat widget']:hover, #lc_text-widget--btn[aria-label='Select to open the chat widget']:focus-visible { animation-play-state:paused; }",
@@ -87,7 +89,7 @@
       if (!button.querySelector(".hou-chat-label")) {
         var label = document.createElement("span");
         label.className = "hou-chat-label";
-        label.textContent = "Hey There!";
+        label.innerHTML = '<span class="hou-chat-label__open">Hey There!</span><span class="hou-chat-label__close">Close</span>';
         label.setAttribute("aria-hidden", "true");
         button.appendChild(label);
       }
